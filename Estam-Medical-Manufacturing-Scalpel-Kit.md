@@ -1,0 +1,1 @@
+*Estam Medical Manufacturing Scalpel Kit* is a barter item in Escape From Hell
