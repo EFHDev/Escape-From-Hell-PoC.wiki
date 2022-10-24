@@ -1,0 +1,1 @@
+Kovacs Stolen hard drive (Stolen HDD) is a Quest item in Escape From Hell
