@@ -1,0 +1,14 @@
+In Escape from Hell, This is ment to be litteral hell. So obviously common health items now have debuffs that compare to real life debuffs inside these objects, such as, in real life, toruniquits hurt.. Alot. Only exception is the Grizzly.
+
+* Changes
+
+This is in order that is shown in "Debuffs"
+| Item  | Debuff 1 | Debuff 2 | Debuff 3 |
+| All medkits (excp. grizzly) | HealthRate -1, 60s|  | |
+| AI-2  | Pain 35s| Contusion 35s| Stamina -1, 60s|
+| Esmach  | Pain 120s  | | | 
+| CAT | Pain 60s |||
+|CALOK B| Pain 10s|||
+|Bandages | Pain 25s |||
+|CMS, Surv12 | Pain 120s | Healthrate -3, 60s|Hand Tremor 60s|
+|Splints | Pain 30s |||
