@@ -13,23 +13,31 @@ Loot generation based on regions of maps.
 Hardcore features
 ----
 
-* Diffrent starting kits
+* Different starting kits
 * Revamped Keycard system
-* Reduced key useage
+* Reduced key usage
 * Keys are rarer
-* AI health incresed (slightly)
-* Incresed Hideout requirements
-* Random Quest changes, to increse diffculty,
+* Redone ammo
+* Medical items have debuffs (on hold)
+* AI Health matching player health (Except bosses ofc)
+* Increased Hideout requirements
+* Random Quest changes, to increase difficulty,
 * Removed Secure container from starter kit
 * More to come
 
 
 Quality of life
 ----
-Containers are containers. Anything will go in it that makes sense to fit in respective container, This ones for the unorganized folk
-Incresed Ammo stacks
+Increased Ammo stacks
+Good recoil system
+Faster hideout production
+Automatic profile backup
 
 Altered Escape inspired items: (Credit to the AE Team)
+
 Med Pouch (Go's in special slot) 4x4 (Does not accept grizzlys)
+
+## [View our recommended client mods here](https://github.com/KestrelYTReal/Escape-From-Hell-PoC/wiki/Realism-Hardcore-Client-mod-recommendations)
+
 
 
