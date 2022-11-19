@@ -24,7 +24,7 @@ MTAR-21   | ![](https://media.discordapp.net/attachments/564934069742338048/1043
 ACR   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 GROZA 1/4   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 AN94   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
-AK5C   | ![](https://cdn.discordapp.com/attachments/799763299813818418/1043398340567646278/image.png) | Model finished| Unfinished
+[AK5C](https://github.com/KestrelYTReal/Escape-From-Hell-PoC/wiki/CCSG-Automatkarbin-5-5.56x45-Assault-Rifle)   | ![](https://cdn.discordapp.com/attachments/799763299813818418/1043398340567646278/image.png) | Model finished| Unfinished
 AK-12/AK9-12   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 GAlIL   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 CZ-805 BREN   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
@@ -42,7 +42,7 @@ SEBURU SHORTY | ![](https://media.discordapp.net/attachments/564934069742338048/
 # Pistol
 Header | Image | Status
 -------|--------------- | ----
-Deagle | ![](https://media.discordapp.net/attachments/564934069742338048/1043088848743309393/unknown.png) | In-game as of InDev POC 0.2.19142
+[Deagle](https://github.com/KestrelYTReal/Escape-From-Hell-PoC/wiki/Magnum-Research-.50-AE-Desert-Eagle) | ![](https://media.discordapp.net/attachments/564934069742338048/1043088848743309393/unknown.png) | In-game as of InDev POC 0.2.19142
 UNICA-6 | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png) | In-game, InDev as of InDev POC 0.2.19142 (Bad model, looking for new one)
 Scorpion | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 TARUS 44| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
