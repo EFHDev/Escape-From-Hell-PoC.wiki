@@ -2,11 +2,24 @@ These are the planned weapons, and what their status are, so ye.
 
 also some of the models might be shit but lOl gun go brrrr
 
-# Rifles
-Key
+## Key
+
 Unfinished: I have a model, and it needs to be edited to better fit Tarkov.
+
 Model Ready: Model is ready for implementation into Escape From Hell
+
 In Dev: Gun is in-dev, and available on the dev branch, it will probably be very broken
+
+In game: Gun is fully balanced, and ready for public release. and is most likely avaiable on public build, 
+# Rifles
+## Key
+
+Unfinished: I have a model, and it needs to be edited to better fit Tarkov.
+
+Model Ready: Model is ready for implementation into Escape From Hell
+
+In Dev: Gun is in-dev, and available on the dev branch, it will probably be very broken
+
 In game: Gun is fully balanced, and ready for public release.
 
 Header | Image | Status
