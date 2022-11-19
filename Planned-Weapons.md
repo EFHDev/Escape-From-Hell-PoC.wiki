@@ -13,7 +13,7 @@ MTAR-21   | ![](https://media.discordapp.net/attachments/564934069742338048/1043
 ACR   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
 GROZA 1/4   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
 AN94   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
-AK5C   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
+AK5C   | ![](https://cdn.discordapp.com/attachments/799763299813818418/1043398340567646278/image.png)
 AK-12/AK9-12   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
 GAlIL   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
 CZ-805 BREN   | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)
