@@ -4,6 +4,8 @@ also some of the models might be shit but lOl gun go brrrr
 
 ## Key
 
+No model: This gun is completly unavaiable, it has not been added in any sense yet, and i do not have a model.
+
 Unfinished: I have a model, and it needs to be edited to better fit Tarkov.
 
 Model Ready: Model is ready for implementation into Escape From Hell
