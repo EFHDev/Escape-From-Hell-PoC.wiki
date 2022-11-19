@@ -45,6 +45,6 @@ Header | Image | Status
 [Deagle](https://github.com/KestrelYTReal/Escape-From-Hell-PoC/wiki/Magnum-Research-.50-AE-Desert-Eagle) | ![](https://media.discordapp.net/attachments/564934069742338048/1043088848743309393/unknown.png) | In-game as of InDev POC 0.2.19142
 UNICA-6 | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png) | In-game, InDev as of InDev POC 0.2.19142 (Bad model, looking for new one)
 Scorpion | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
-TARUS 44| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
+TARUS 44| ![](https://media.discordapp.net/attachments/564934069742338048/1043618315077161020/image.png)| Model Ready
 M93R| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 CZ-75| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
