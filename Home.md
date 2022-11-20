@@ -23,6 +23,7 @@ Hardcore features
 * Increased Hideout requirements
 * Random Quest changes, to increase difficulty,
 * Removed Secure container from starter kit
+* Panic system with debuffs
 * More to come
 
 
