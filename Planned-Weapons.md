@@ -55,3 +55,4 @@ Scorpion | ![](https://media.discordapp.net/attachments/564934069742338048/10430
 TARUS 44| ![](https://media.discordapp.net/attachments/564934069742338048/1043618315077161020/image.png)| Model Ready
 M93R| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
 CZ-75| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
+Browning High Power| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png)| Unfinished
