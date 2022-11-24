@@ -32,7 +32,10 @@ M16A4/A3/A2/MK1   | ![](https://media.discordapp.net/attachments/564934069742338
 AR-15 SPORT/MK18/MCX SPEAR(XM5, Raptor)/ | ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png) | Unfinished
 VSS-15| ![](https://media.discordapp.net/attachments/564934069742338048/1043107121459372062/image.png) | In-game, InDev as of InDev POC 0.2.19142
 More unidentified...| ![](https://media.discordapp.net/attachments/564934069742338048/1043090123086118963/Missing_image_1_30.png) | More planned soon
-
+#DMR
+Header | Image | Status
+-------|--------------- | ----
+SCAR SSR | N/A | Unfinished
 # Bolt Action Rifle
 Header | Image | Status
 -------|--------------- | ----
