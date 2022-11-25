@@ -32,7 +32,12 @@ Features are CLASSIFIED! (its being drawn up lol)
 
 Expected Release: Q2 2022
 
+Development will start right after Base-Game is ready.
+
+***
+
 # EFH: Rise of Red
+<img align="right" width="233" height="233" src="https://cdn.discordapp.com/attachments/564934069742338048/1045568446584340580/Rise-of-Red.png?width=785&height=700">
 Rise of Red includes Vietnam Era weapons, such as the M16, the AK Type 1, M14, China Lake, all that jazz, its fun shit, 
 
 Expected Release: Q4 2022 (at lastest)
