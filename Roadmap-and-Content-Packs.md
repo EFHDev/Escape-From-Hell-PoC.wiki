@@ -13,7 +13,7 @@ Base Game Features, such as overhauled recoil, guns that did not need a new bund
 * Lore changes
 * Redone keycard system, redone keys, 
 * Redone drugs, meds, and quests
-* Redone hideout,
+* Overhauled hideout,
 * Better AI, not in a cheaty way, 
 * New bosses, 
 * Panic system
