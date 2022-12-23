@@ -3,6 +3,17 @@ So basiclly there i was sitting, barbucue sauce on my tiddies
 So the fuck is this?
 its a really hard fucking build of tarkov, that will make you beg for your nipples back (https://www.youtube.com/watch?v=_-T-Vr-Ww4s)
 
+
+## Discord n Trello
+Join the discord to see teases, n shit before this releases.
+
+https://discord.gg/rPy6qsAmfE
+
+Here's a Trello link to, to follow along with the roadmap
+
+https://trello.com/b/CNjebPJb/escape-from-hell-to-do
+
+
 FEATURES (Some unfinished/unstarted)
 ----
 
