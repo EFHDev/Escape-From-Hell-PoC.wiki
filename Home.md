@@ -41,8 +41,11 @@ Hardcore features
 Quality of life
 ----
 Increased Ammo stacks
+
 Good recoil system
+
 Faster hideout production
+
 Automatic profile backup
 
 Altered Escape inspired items: (Credit to the AE Team)
